@@ -22,28 +22,10 @@
       nomor: 0
     };
   }
-
-  function dataContoh() {
-    var d = dataKosong();
-    d.toko = { namaDariTema: true, nama: NAMA_TEMA, alamat: 'Jl. Merdeka No. 12, Bandung', telp: '0812-0000-1234', footer: 'Terima kasih, sampai jumpa lagi!', rekening: 'Bank Contoh 0000000000 a.n. ' + NAMA_TEMA };
-    d.kategori = ['Kopi', 'Non-Kopi', 'Makanan', 'Camilan'];
-    var p = [
-      ['Kopi Susu Gula Aren', 'Kopi', 40, [['Reguler', 18000], ['Large', 23000]]],
-      ['Americano', 'Kopi', 50, [['Hot', 15000], ['Ice', 17000]]],
-      ['Cappuccino', 'Kopi', 30, [['Reguler', 22000]]],
-      ['Matcha Latte', 'Non-Kopi', 25, [['Reguler', 22000], ['Large', 27000]]],
-      ['Cokelat Panas', 'Non-Kopi', 20, [['Reguler', 18000]]],
-      ['Teh Lemon', 'Non-Kopi', 60, [['Reguler', 10000]]],
-      ['Nasi Goreng Kampung', 'Makanan', 15, [['Biasa', 22000], ['Spesial', 28000]]],
-      ['Mie Goreng', 'Makanan', 4, [['Biasa', 18000]]],
-      ['Roti Bakar', 'Camilan', 18, [['Cokelat', 15000], ['Keju', 17000], ['Campur', 19000]]],
-      ['Kentang Goreng', 'Camilan', 22, [['Reguler', 14000]]],
-      ['Pisang Goreng', 'Camilan', 0, [['Isi 5', 12000]]]
-    ];
     d.produk = p.map(function (x, i) {
       return { id: 'p' + (i + 1), nama: x[0], kategori: x[1], stok: x[2], foto: KONFIG.fotoProduk[x[0]] || '', varian: x[3].map(function (v) { return { nama: v[0], harga: v[1] }; }) };
     });
-    d.kasir.push({ id: 'k2', nama: 'Sari', pin: '1111', peran: 'kasir' });
+    d.kasir.push({ id: 'k2', nama: kasir, pin: '1111', peran: 'kasir' });
     // transaksi contoh 30 hari terakhir
     var acak = semai(7);
     var sekarang = new Date();
