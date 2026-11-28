@@ -1,0 +1,2 @@
+# Kasir-Seragam
+POS Seragam
